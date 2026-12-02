@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 // e não contabilizar envelopes de edição como novas mensagens recebidas.
 const root = new URL("../node_modules/@whiskeysockets/baileys/", import.meta.url);
 const version = JSON.parse(readFileSync(new URL("package.json", root), "utf8")).version;
-if (version !== "7.0.0-rc14") throw new Error("Revise os patches de edição ao atualizar o Baileys.");
+if (version !== "7.0.0") throw new Error("Revise os patches de edição ao atualizar o Baileys.");
 const patches = [
   ["lib/Utils/decode-wa-message.js", "msg = msg.deviceSentMessage?.message || msg;", `if (msg.deviceSentMessage?.message) {
                             const inner = msg.deviceSentMessage.message;

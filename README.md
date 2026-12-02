@@ -115,6 +115,6 @@ dotnet ef migrations add NomeDaAlteracao --project apps/api
 
 Abra **Conversas → Conectar WhatsApp** e escaneie o QR Code em **Aparelhos conectados** no celular. Nenhuma conta externa é conectada automaticamente pelo projeto.
 
-Baileys é uma integração não oficial com WhatsApp Web. O projeto fixa `7.0.0-rc14`, versão do canal atual utilizada nesta implementação, e mantém o lockfile. A compatibilidade depende do protocolo e da conta. A homologação de recebimento, anexos, edição, resposta e disparos precisa de uma conta real conectada. Nenhum envio real faz parte dos testes automatizados.
+Baileys é uma integração não oficial com WhatsApp Web. O projeto fixa `7.0.0`, versão estável, e mantém o lockfile. A compatibilidade depende do protocolo e da conta. A homologação de recebimento, anexos, edição, resposta e disparos precisa de uma conta real conectada. Nenhum envio real faz parte dos testes automatizados.
 
 O histórico contém apenas mensagens sincronizadas/recebidas pelo serviço. O download de mídias depende da sessão de origem conectada e da disponibilidade do arquivo no WhatsApp; arquivos de mídia recebidos não são arquivados permanentemente. Conversas de grupo ou sem telefone resolvido são exibidas para consulta, sem envio. Lotes interrompidos por reinício não são retomados automaticamente, para evitar duplicação de mensagens.
